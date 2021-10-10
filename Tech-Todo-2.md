@@ -28,5 +28,5 @@ Hier kwam de eerste foutmelding:
 Hieruit haalde ik “No such file or directory” dus ik keek of ik die (ArduinoHttpClient.h) file/directory had en die had ik inderdaad niet. Dus geprobeerd Adafruit te updaten (kon niet, was al up to date). Vervolgens Arduino opnieuw geïnstalleerd (had volgens mij oudere versie ivm het vak Ubicomp). Na installatie de libraries geupdate/opnieuw geïnstalleerd. Toen opnieuw geprobeerd, en toen lukte het. 
 Wel zag ik rare tekens in de Serial monitor, maar dit was makkelijk op te lossen met de “hint”: Baud rate.
 Toen dit eenmaal gefixed was kon ik de led strip met mijn mobiel van kleur laten veranderen.
-Verder ben ik tegen geen problemen aangelopen.
+Verder ben ik tegen geen problemen aangelopen.  
 Voor bronnen/hulpmiddelen heb ik alleen het “Todo 2: Adafruit IO v3 - IoT” document gebruikt.
