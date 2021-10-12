@@ -1,6 +1,6 @@
 # Philips hue <5€
 
-- Already has Adafruit installed, so I skipped step 1.
+- Already had Adafruit installed, so I skipped step 1.
 
 - Followed Adafruit IO setup and created the colorpicker. Fairly straight forward, didn't run into any problems.
 
