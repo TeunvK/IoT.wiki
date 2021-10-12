@@ -48,13 +48,24 @@ With those files I managed to add some code to the FlashLED file.
    `#define NUMPIXELS 14    // Amount of pixels on led strip`  
    `#define PIXEL_TYPE    NEO_GRB + NEO_KHZ800`  
    `Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIXEL_PIN, PIXEL_TYPE);`
-3. Finally I added code at the /ledon and /ledoff to turn the led strip on and off:  
-  `if (text == "/ledon")`  
-  `{`  
-  `for(int i=0; i<NUMPIXELS; ++i) {`  
-       `pixels.setPixelColor(i, pixels.Color(150, 0, 0));`  
-      `}`  
-    `pixels.show();`  
-`}`  
-And for the /ledoff  
- `pixels.clear();` 
+3.  I added code at the /ledon and /ledoff to turn the led strip on and off:  
+  ![code_img](https://raw.githubusercontent.com/TeunvK/IoT/main/Images/code_1.png)
+4. As last I added the init in the setup  
+  `pixels.begin();`  
+  `pixels.show();`  
+
+After that I tried to run it.  
+And it worked.  
+/ledon turned the ledstrip on, however /ledoff didn't turn it back off.  
+So I looked back at the other 2 files I used as reference and noticed I missed some comments about the `pixels.show();` function  
+"// Send the updated pixel colors to the hardware."
+So I added that function to my /ledoff statement  
+![code_img2](https://raw.githubusercontent.com/TeunvK/IoT/main/Images/code_2.png)  
+and now it works!  
+
+Tried to change the colors of the led strip  
+![code_img3](https://raw.githubusercontent.com/TeunvK/IoT/main/Images/code_3.png)
+this didn't work, so I looked at my code and tried setting the color to the updated COLOR variable again.  
+![code_img4](https://raw.githubusercontent.com/TeunvK/IoT/main/Images/code_4.png)
+And this worked.
+ 
