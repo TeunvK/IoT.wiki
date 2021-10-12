@@ -1,11 +1,12 @@
 # Philips hue <5€
 
-- Ik had Adafruit IO al geïnstalleerd staan dus had ik stap 1 overgeslagen.
+- Already has Adafruit installed, so I skipped step 1.
 
-- Adafruit IO setup gevolgd en colorpicker aangemaakt. Vrij simpel, geen probleem mee gehad.
+- Followed Adafruit IO setup and created the colorpicker. Fairly straight forward, didn't run into any problems.
 
-- Code (File > Examples > Adafruit IO Arduino > adafruitio_14_ neopixel), settings aangepast ( pixel_pin naar D5 gezet en config.h aangepast). En geprobeerd te verifiëren. 
-Hier kwam de eerste foutmelding:
+- Code (File > Examples > Adafruit IO Arduino > adafruitio_14_ neopixel), changed settings ( pixel_pin to D5 and edited config.h). 
+Tried to verify. 
+First error:
 
 `Arduino: 1.8.9 (Windows 10), Board: "NodeMCU 1.0 (ESP-12E Module), 80 MHz, Flash, Disabled (new aborts on oom), Disabled, All SSL ciphers (most compatible), 32KB cache + 32KB IRAM (balanced), Use pgm_read macros for IRAM/PROGMEM, 4MB (FS:3MB OTA:~512KB), 2, v2 Lower Memory, Disabled, None, Only Sketch, 921600"`
 
@@ -25,8 +26,8 @@ Hier kwam de eerste foutmelding:
 `"Show verbose output during compilation"`
 `option enabled in File -> Preferences.`
 
-Hieruit haalde ik “No such file or directory” dus ik keek of ik die (ArduinoHttpClient.h) file/directory had en die had ik inderdaad niet. Dus geprobeerd Adafruit te updaten (kon niet, was al up to date). Vervolgens Arduino opnieuw geïnstalleerd (had volgens mij oudere versie ivm het vak Ubicomp). Na installatie de libraries geupdate/opnieuw geïnstalleerd. Toen opnieuw geprobeerd, en toen lukte het. 
-Wel zag ik rare tekens in de Serial monitor, maar dit was makkelijk op te lossen met de “hint”: Baud rate.
-Toen dit eenmaal gefixed was kon ik de led strip met mijn mobiel van kleur laten veranderen.
-Verder ben ik tegen geen problemen aangelopen.  
-Voor bronnen/hulpmiddelen heb ik alleen het “Todo 2: Adafruit IO v3 - IoT” document gebruikt.
+Noticed the “No such file or directory”, so I checked if the ArduinoHttpClient.h file existed, and as expected it didn't. After that I tried updating Adafruit, but it was already up to date. So I reïnstalled Arduino (had an older version because of the Ubicomp class). After installation I updated / reinstalled the libraries. Following this I restarted Arduino. After doing this I tried to verify again and it worked.
+
+I encountered some weird characters in my Serial monitor, but simply by changing the Baud rate this was fixed.
+
+As for sources I've only used the “Todo 2: Adafruit IO v3 - IoT” document.
