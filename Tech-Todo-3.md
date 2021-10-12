@@ -35,3 +35,26 @@ Tried to verify it, it worked.
 Uploading it to my esp board also worked.
 Went into Telegram and tried /ledon, which turned on the builtin led and /ledoff turned it off again.
 So this process of setting up the bot worked without getting any errors.
+
+
+After that I continued in the same file (FlashLED) and opened up 2 other files to help me connect the led strip:  
+- **File** > **Examples** > **Adafruit NeoPixel** > **simple**
+- **File** > **Examples** > **Adafruit IO Arduino** > **adafruitio_14_neopixel**  
+
+With those files I managed to add some code to the FlashLED file.
+1. 1st I included the neopixel library `#include <Adafruit_NeoPixel.h>`
+2. Then I defined the pin, the amount of lights and declared the strip  
+   `#define PIXEL_PIN D5    //Pin where the pixel is connected to`  
+   `#define NUMPIXELS 14    // Amount of pixels on led strip`  
+   `#define PIXEL_TYPE    NEO_GRB + NEO_KHZ800`  
+   `Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIXEL_PIN, PIXEL_TYPE);`
+3. Finally I added code at the /ledon and /ledoff to turn the led strip on and off:  
+  `if (text == "/ledon")`  
+  `{`  
+  `for(int i=0; i<NUMPIXELS; ++i) {`  
+       `pixels.setPixelColor(i, pixels.Color(150, 0, 0));`  
+      `}`  
+    `pixels.show();`  
+`}`  
+And for the /ledoff  
+ `pixels.clear();` 
