@@ -64,8 +64,8 @@ So I added that function to my /ledoff statement
 and now it works!  
 
 Tried to change the colors of the led strip  
-![code_img3](https://raw.githubusercontent.com/TeunvK/IoT/main/Images/code_3.png)
+![code_img3](https://raw.githubusercontent.com/TeunvK/IoT/main/Images/code_3.png)  
 this didn't work, so I looked at my code and tried setting the color to the updated COLOR variable again.  
-![code_img4](https://raw.githubusercontent.com/TeunvK/IoT/main/Images/code_4.png)
+![code_img4](https://raw.githubusercontent.com/TeunvK/IoT/main/Images/code_4.png)  
 And this worked.
  
