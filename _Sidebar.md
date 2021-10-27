@@ -7,4 +7,4 @@
 - UX
   -  [[UX Todo 1]]
   -  [[UX Todo 2]]
-- [[Smart-Lock]]
+- [[Final concept: Smart Lock]]
